@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://yeoksamprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:4140805bf75661f0388c8e47cd7eef72838e4bb3ae45028094b1250c2551feb4:ANvGM16H7lreemQleAEgWQ==
